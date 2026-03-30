@@ -1,0 +1,8 @@
+gymnasium==0.29.1
+pygame==2.5.2
+pymunk==6.7.0
+numpy==1.26.4
+
+# Training deps (SB3 + torch) are intentionally not pinned here because on Linux,
+# `pip install torch` often pulls very large CUDA wheels. See README for CPU-only
+# torch install instructions.

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Pygame / rendering artifacts
+*.log
+
+# RL training outputs
+runs/
+*.zip
+
+# OS/editor
+.DS_Store
+.cursor/
+
